@@ -85,7 +85,7 @@ export default function Home() {
             <p className="eyebrow"><span /> Independent product studio</p>
             <h1>
               Three brands. One Company.
-              Built to <em>help people</em> think, connect, and act with intention.
+              Built to <em>help people</em> think, connect, and act with intention and joy.
             </h1>
             <p className="hero-intro">
               Human flourishing depends upon the quality of our decisions, and technology should help us make better ones.
