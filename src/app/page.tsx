@@ -84,7 +84,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow"><span /> Independent product studio</p>
             <h1>
-              Three brands. One Company.
+              Many brands. One Company.
               Built to <em>help people</em> think, connect, and act with intention and joy.
             </h1>
             <p className="hero-intro">
