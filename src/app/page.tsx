@@ -5,9 +5,9 @@ const ventures = [
     number: "01",
     name: "DiaryBub",
     category: "Personal · journaling",
-    statement: "Journal for you. Share with your people.",
+    statement: "Quite possibly the best journaling app ever invented.",
     description:
-      "Private journals and shared Journal Bubbles for the people you choose—with no public feed.",
+      "Multiple journal Bubbles, human guidance, and Bubba AI. Journal privately or share with your people, without a public feed.",
     illustration: "diary",
     href: "https://diarybub.com",
     tone: "diary",
