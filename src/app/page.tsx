@@ -70,8 +70,9 @@ const ventures = [
     description:
       "An iPhone-first augmented-reality project for discovering approved paintings on real walls and seeing art in place.",
     illustration: "mitw",
+    href: "https://museumsinthewild.com",
     tone: "mitw",
-    linkLabel: "In development",
+    linkLabel: "Visit MITW",
   },
 ];
 
