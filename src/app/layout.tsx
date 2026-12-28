@@ -13,9 +13,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Playful Machine Inc.",
+  title: "Playful Machine — Independent Product Studio",
   description:
-    "Playful Machine Inc. builds calm, thoughtful software that helps people reflect, communicate intentionally, and make wiser decisions together.",
+    "Playful Machine is an independent product studio building thoughtful products for real life, from journaling and reminders to food, healthcare, community decisions, and art.",
 };
 
 export default function RootLayout({
