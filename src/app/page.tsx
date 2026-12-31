@@ -392,7 +392,7 @@ export default function Home() {
             <span>Playful Machine</span>
           </div>
           <p>Thoughtful products for real life</p>
-          <p>© {new Date().getFullYear()} Playful Machine</p>
+          <p>© {new Date().getFullYear()} Playful Machine<br />Founded by <a href="https://buildwithbuckley.com/" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>William Reed Buckley Mower</a>.</p>
         </div>
       </footer>
     </div>
