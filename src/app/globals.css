@@ -193,3 +193,5 @@ footer { background: var(--ink); color: var(--cream); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.business-phone a { text-decoration: underline; text-underline-offset: 3px; }

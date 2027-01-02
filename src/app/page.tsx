@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BUSINESS_PHONE, BUSINESS_PHONE_DISPLAY } from "./contact";
 
 const ventures = [
   {
@@ -381,6 +382,7 @@ export default function Home() {
             <a className="button" href="mailto:support@playfulmachine.com">
               Start a conversation <Arrow />
             </a>
+            <p className="business-phone"><a href={`tel:${BUSINESS_PHONE}`}>Call {BUSINESS_PHONE_DISPLAY}</a></p>
           </div>
         </section>
       </main>
@@ -392,7 +394,7 @@ export default function Home() {
             <span>Playful Machine</span>
           </div>
           <p>Thoughtful products for real life</p>
-          <p>© {new Date().getFullYear()} Playful Machine<br />Founded by <a href="https://buildwithbuckley.com/" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>William Reed Buckley Mower</a>.</p>
+          <p>© {new Date().getFullYear()} Playful Machine<br />Founded by <a href="https://buildwithbuckley.com/" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>William Reed Buckley Mower</a>.<br /><a href={`tel:${BUSINESS_PHONE}`} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{BUSINESS_PHONE_DISPLAY}</a></p>
         </div>
       </footer>
     </div>

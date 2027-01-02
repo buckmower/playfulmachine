@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Fraunces } from "next/font/google";
 import "./globals.css";
+import { BUSINESS_PHONE } from "./contact";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -31,7 +32,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${fraunces.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col"><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", "@id": "https://playfulmachine.com/#organization", name: "Playful Machine Inc.", url: "https://playfulmachine.com/", founder: { "@type": "Person", "@id": "https://buildwithbuckley.com/#person", name: "William Reed Buckley Mower", url: "https://buildwithbuckley.com/" } }) }} />{children}</body>
+      <body className="min-h-full flex flex-col"><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", "@id": "https://playfulmachine.com/#organization", name: "Playful Machine Inc.", url: "https://playfulmachine.com/", telephone: BUSINESS_PHONE, founder: { "@type": "Person", "@id": "https://buildwithbuckley.com/#person", name: "William Reed Buckley Mower", url: "https://buildwithbuckley.com/" } }) }} />{children}</body>
     </html>
   );
 }
